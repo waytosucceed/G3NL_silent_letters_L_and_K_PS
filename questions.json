@@ -1,0 +1,212 @@
+{
+  "heading": "Silent letters (L and K)",
+  "topics": [
+    {
+      "heading": "Silent letters (L and K)",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Hear the word and find out if the letter L in this word is silent or not<br>",
+    "questionSound": "./assests/sounds/walk.mp3",
+    "options": [
+      {"text": "Silent", "sound": ""},
+      {"text": "Not silent", "sound": ""}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Hear the word and find out if the letter L in this word is silent or not<br>",
+    "questionSound": "./assests/sounds/melt.mp3",
+    "options": [
+      {"text": "Silent", "sound": ""},
+      {"text": "Not silent", "sound": ""}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Hear the word and find out if the letter L in this word is silent or not<br>",
+    "questionSound": "./assests/sounds/palm.mp3",
+    "options": [
+      {"text": "Silent", "sound": ""},
+      {"text": "Not silent", "sound": ""}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Hear the word and find out if the letter L in this word is silent or not<br>",
+    "questionSound": "./assests/sounds/smell.mp3",
+    "options": [
+      {"text": "Silent", "sound": ""},
+      {"text": "Not silent", "sound": ""}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Hear the word and find out if the letter L in this word is silent or not<br>",
+    "questionSound": "./assests/sounds/could.mp3",
+    "options": [
+      {"text": "Silent", "sound": ""},
+      {"text": "Not silent", "sound": ""}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Pick the word that begins with a silent K.",
+    "options": [
+      {"text": "king", "sound": "./assests/sounds/king.mp3"},
+      {"text": "knee", "sound": "./assests/sounds/knee.mp3"},
+      {"text": "kite", "sound": "./assests/sounds/kite.mp3"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Pick the word that begins with a silent K.",
+    "options": [
+      {"text": "kettle", "sound": "./assests/sounds/kettle.mp3"},
+      {"text": "knife", "sound": "./assests/sounds/knife.mp3"},
+      {"text": "keep", "sound": "./assests/sounds/keep.mp3"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Pick the word that begins with a silent K.",
+    "options": [
+      {"text": "knight", "sound": "./assests/sounds/knight.mp3"},
+      {"text": "koala", "sound": "./assests/sounds/koala.mp3"},
+      {"text": "key", "sound": "./assests/sounds/key.mp3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Pick the word that begins with a silent K.",
+    "options": [
+      {"text": "know", "sound": "./assests/sounds/know.mp3"},
+      {"text": "kite", "sound": "./assests/sounds/kite.mp3"},
+      {"text": "king", "sound": "./assests/sounds/king.mp3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Pick the word that begins with a silent K.",
+    "options": [
+      {"text": "kind", "sound": "./assests/sounds/kind.mp3"},
+      {"text": "kill", "sound": "./assests/sounds/kill.mp3"},
+      {"text": "knot", "sound": "./assests/sounds/knot.mp3"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "Choose the word in which the letter L is silent.",
+    "options": [
+      {"text": "Bulb", "sound": "./assests/sounds/bulb.mp3"},
+      {"text": "Yolk", "sound": "./assests/sounds/yolk.mp3"},
+      {"text": "Cold", "sound": "./assests/sounds/cold.mp3"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Choose the word in which the letter L is silent.",
+    "options": [
+      {"text": "Label", "sound": "./assests/sounds/label.mp3"},
+      {"text": "Calm", "sound": "./assests/sounds/calm.mp3"},
+      {"text": "Call", "sound": "./assests/sounds/call.mp3"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Choose the word in which the letter L is silent.",
+    "options": [
+      {"text": "Talk", "sound": "./assests/sounds/talk.mp3"},
+      {"text": "Tall", "sound": "./assests/sounds/tall.mp3"},
+      {"text": "Tail", "sound": "./assests/sounds/tail.mp3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Choose the word in which the letter L is silent.",
+    "options": [
+      {"text": "Melt", "sound": "./assests/sounds/melt.mp3"},
+      {"text": "Bald", "sound": "./assests/sounds/bald.mp3"},
+      {"text": "Half", "sound": "./assests/sounds/half.mp3"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Choose the word in which the letter L is silent.",
+    "options": [
+      {"text": "Balloon", "sound": "./assests/sounds/ballon.mp3"},
+      {"text": "Balm", "sound": "./assests/sounds/balm.mp3"},
+      {"text": "Bell", "sound": "./assests/sounds/bell.mp3"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Choose the word in which the letter L is silent.",
+    "options": [
+      {"text": "Real", "sound": "./assests/sounds/real.mp3"},
+      {"text": "Smell", "sound": "./assests/sounds/smell.mp3"},
+      {"text": "Would", "sound": "./assests/sounds/would.mp3"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "Fill in the blank with the correct spelling:<br> She wore a ___ around her neck.",
+    "options": [
+      {"text": "Scarf", "sound": ""},
+      {"text": "Skarf", "sound": ""},
+      {"text": "Scarfe", "sound": ""}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Fill in the blank with the correct spelling:<br> The children will ___ a tree in the park.",
+    "options": [
+      {"text": "Clime", "sound": ""},
+      {"text": "Climb", "sound": ""},
+      {"text": "Klemb", "sound": ""}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Fill in the blank with the correct spelling:<br> It’s important to brush your ___ every day.",
+    "options": [
+      {"text": "Teeth", "sound": ""},
+      {"text": "Teath", "sound": ""},
+      {"text": "Teet", "sound": ""}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Fill in the blank with the correct spelling:<br> Please don’t ___ your toys on the floor.",
+    "options": [
+      {"text": "Leaf", "sound": ""},
+      {"text": "Leave", "sound": ""},
+      {"text": "Leev", "sound": ""}
+    ],
+    "answer": 1
+  }
+]
+
+      
+    }
+  ]
+}
